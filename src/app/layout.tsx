@@ -19,6 +19,7 @@ export const metadata: Metadata = {
   title: "سافر من القاهرة إلى تركيا، ألبانيا، أرمينيا وتونس الجميلة",
   description: "عروض رحلات من القاهرة إلى تركيا، ألبانيا، أرمينيا وتونس الجميلة طيران مباشر بأفضل الأسعار فى مصر، واستمتع بأقوى باقات السفر المتكاملة من طيران وانتقالات وجولات سياحية.",
   keywords: ["سياحة لتركيا", "عروض تونس", "رحلات إسطنبول", "أنطاليا طيران مباشر", "سفر تونس من مصر", "حجز رحلات تركيا", "لو كوست هوليدايز"],
+
   authors: [{ name: "Low Cost Holidays" }],
   icons: {
     icon: [
@@ -27,6 +28,10 @@ export const metadata: Metadata = {
     ],
     apple: "/icon.png",
   },
+  other: {
+    "facebook-domain-verification": "9t2y9khscf74onusuamxlvs041qqiy",
+  },
+
   openGraph: {
     title: "سافر من القاهرة إلى تركيا، ألبانيا، أرمينيا وتونس الجميلة",
     description: "عروض رحلات من القاهرة إلى تركيا، ألبانيا، أرمينيا وتونس الجميلة طيران مباشر بأفضل الأسعار فى مصر، واستمتع بأقوى باقات السفر المتكاملة من طيران وانتقالات وجولات سياحية.",
@@ -41,6 +46,7 @@ export const metadata: Metadata = {
     ],
     locale: "ar_EG",
     type: "website",
+
   },
   twitter: {
     card: "summary_large_image",
@@ -67,6 +73,7 @@ export default function RootLayout({
       className={`${cairo.variable} h-full antialiased scroll-smooth`}
       data-scroll-behavior="smooth"
     >
+
       <GoogleTagManager gtmId="GTM-KD8TMC9R" />
       <body className="min-h-full flex flex-col bg-brand-offwhite text-brand-blue font-cairo overflow-x-hidden selection:bg-brand-orange selection:text-white">
 
