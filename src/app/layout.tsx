@@ -15,7 +15,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://lowcostholidays.com.eg"),
+  metadataBase: new URL("https://travelshop.tours"),
   title: "سافر من القاهرة إلى تركيا، ألبانيا، أرمينيا وتونس الجميلة",
   description: "عروض رحلات من القاهرة إلى تركيا، ألبانيا، أرمينيا وتونس الجميلة طيران مباشر بأفضل الأسعار فى مصر، واستمتع بأقوى باقات السفر المتكاملة من طيران وانتقالات وجولات سياحية.",
   keywords: ["سياحة لتركيا", "عروض تونس", "رحلات إسطنبول", "أنطاليا طيران مباشر", "سفر تونس من مصر", "حجز رحلات تركيا", "لو كوست هوليدايز"],
